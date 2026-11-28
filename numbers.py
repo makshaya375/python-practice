@@ -1,0 +1,14 @@
+num1=1+3
+print(num1)
+num2=3
+print(num2+num1)
+a=10
+b=5
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a//b)
+print(a%b)
+print(a**b)
+print(a^b)
