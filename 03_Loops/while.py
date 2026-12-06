@@ -12,7 +12,7 @@ print(i)
 i=1
 j=1
 while i<=5:
-    print(" rosy",end="")#end for avoiding next line
+    print(" rosy",end="")#end for avoid next line
     while j<=4:
         print(" bark",end=" ")
         j+=1

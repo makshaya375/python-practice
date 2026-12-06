@@ -1,0 +1,12 @@
+#oop=>obj oriented programming
+#for ex:for employee => name job contact are the parameters,behaviour
+#ojc knows something and does something
+#class =>blueprint
+#class(property=>variables,methods=>behaviour)
+class computer:
+    def config(self):
+        print("i7,16GB,1TB")
+com1=computer()
+com2=computer()
+#computer.config(comp1)
+com1.config()

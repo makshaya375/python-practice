@@ -1,13 +1,10 @@
-#func calling itself
-# import sys
-# from time import sleep
-# sys.setrecursionlimit(100)
-# print(sys.getrecursionlimit())
-# count=1
-# def a():
-#     global count
-#     print("hello",count)
-#     count=count+1
-#     sleep(0.002)
-#     a()
-# a()
+#python writing files(.txt,.json,.csv)
+# employees=["A","B","C","D"]
+# file_path="C:/Users/Admin/Desktop/writing_file_python"
+# try:
+#     with open(file_path,"w") as file:
+#         for employee in employees:
+#             file.write(employee + " ")
+#             print(f"{file_path} was created")
+# except FileExistsError:
+#     print(f"{file_path} already exists")
