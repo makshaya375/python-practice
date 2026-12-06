@@ -13,6 +13,10 @@ Topics
 5. Functions
 6. Modules
 7. Data Structures and Algorithms
+8. Object-Oriented-Programming
+9. Exception Handling
+10. File Handling
+11. Multithreading 
 
 Goal
 
